@@ -2,8 +2,6 @@
 
 ---
 
-# ✅ **README.md (Final Version)**
-
 ```markdown
 # GPU & CPU Randomized Stress Test  
 A lightweight, auto-adaptive system stress tool designed to generate **realistic, randomized load** on GPU, CPU, and RAM.  
