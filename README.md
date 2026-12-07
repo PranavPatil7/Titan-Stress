@@ -1,5 +1,4 @@
-# gpu_stress_testBelow is a clean, professional **README.md** you can place directly in your repo `gpu_stress_test`.
-It explains usage, architecture, requirements, curl-based execution, and safety notes.
+# Titan Stress
 
 ---
 
@@ -172,17 +171,6 @@ This makes the load pattern realistic and unpredictable.
 * Power-capped stress mode
 
 ---
-
-## 👨‍💻 Author
-
-Developed by **Aniket Jire**
-GitHub: [aj-1996](https://github.com/aj-1996)
-
----
-
-## 💬 Contributions
-
-PRs and improvements are welcome!
 
 ---
 
